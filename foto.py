@@ -152,7 +152,8 @@ background:#fff;color:#1d3d6b;border:1px solid rgba(29,61,107,.2)}
 {CARDS}
   </div>
   <footer><p>Вопросы по автомобилю — Юрию:</p>
-    <a class="btn g1" href="https://t.me/YuraZol">Telegram</a><a class="btn" href="{MAX}">MAX</a><a class="btn" href="https://wa.me/79119261617">WhatsApp</a>{MORE}</footer>
+    <a class="btn g1" href="https://t.me/YuraZol">Telegram</a><a class="btn" href="{MAX}">MAX</a><a class="btn" href="https://wa.me/79119261617">WhatsApp</a>{MORE}
+    <p style="flex-basis:100%;font-size:13px">ИП Золотарев Юрий Николаевич, ИНН 183474446770, ОГРНИП 320183200041847</p></footer>
 </div>
 <script type="module">
 import PhotoSwipeLightbox from '../../assets/vendor/photoswipe/photoswipe-lightbox.esm.min.js';
